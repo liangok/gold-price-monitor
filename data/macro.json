@@ -1,52 +1,52 @@
 {
  "schema_version": 1,
  "source": "东方财富",
- "updated_at": "2026-11-07T22:37:58+08:00",
+ "updated_at": "2026-12-21T17:38:50+08:00",
  "series": {
   "gold_spot": {
    "name": "伦敦金现",
-   "date": "2026-11-06",
-   "value": 4070.75,
-   "chg20_pct": -0.02415,
-   "chg30_pct": -0.01074,
-   "chg20_abs": -100.73,
-   "history_points": 5186
+   "date": "2026-12-21",
+   "value": 3647.74,
+   "chg20_pct": 0.02506,
+   "chg30_pct": -0.09616,
+   "chg20_abs": 89.11,
+   "history_points": 5185
   },
   "dxy": {
    "name": "美元指数",
-   "date": "2026-11-06",
-   "value": 101.4681,
-   "chg20_pct": -0.00619,
-   "chg30_pct": 0.00478,
-   "chg20_abs": -0.6317,
-   "history_points": 10603
+   "date": "2026-12-21",
+   "value": 106.2284,
+   "chg20_pct": 0.02389,
+   "chg30_pct": 0.04671,
+   "chg20_abs": 2.4784,
+   "history_points": 10634
   },
   "usdcny": {
    "name": "在岸人民币",
-   "date": "2026-11-06",
-   "value": 6.668,
-   "chg20_pct": -0.00351,
-   "chg30_pct": -0.00263,
-   "chg20_abs": -0.0235,
-   "history_points": 8050
+   "date": "2026-12-21",
+   "value": 6.703,
+   "chg20_pct": 0.00634,
+   "chg30_pct": 0.0054,
+   "chg20_abs": 0.0422,
+   "history_points": 8081
   },
   "us2y": {
    "name": "美债2年",
-   "date": "2026-11-06",
-   "value": 4.51,
-   "chg20_pct": -0.06042,
-   "chg30_pct": -0.06237,
-   "chg20_abs": -0.29,
-   "history_points": 463
+   "date": "2026-12-18",
+   "value": 4.81,
+   "chg20_pct": 0.03888,
+   "chg30_pct": 0.07848,
+   "chg20_abs": 0.18,
+   "history_points": 491
   },
   "us10y": {
    "name": "美债10年",
-   "date": "2026-11-06",
-   "value": 4.86,
-   "chg20_pct": -0.07252,
-   "chg30_pct": -0.05996,
-   "chg20_abs": -0.38,
-   "history_points": 463
+   "date": "2026-12-18",
+   "value": 4.98,
+   "chg20_pct": 0.0122,
+   "chg30_pct": 0.02893,
+   "chg20_abs": 0.06,
+   "history_points": 491
   }
  },
  "spot_gold": {

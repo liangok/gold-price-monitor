@@ -1,366 +1,366 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-07T22:37:58+08:00",
- "data_date": "2026-11-07",
+ "generated_at": "2026-12-21T17:38:50+08:00",
+ "data_date": "2026-12-21",
  "benchmark": {
   "symbol": "Au99.99",
   "name": "上海黄金交易所 Au99.99",
   "unit": "CNY/g",
   "source": "sge.com.cn",
-  "date": "2026-11-06",
-  "open": 887.0,
-  "close": 868.57,
-  "low": 866.14,
-  "high": 887.0
+  "date": "2026-12-21",
+  "open": 799.0,
+  "close": 789.58,
+  "low": 783.0,
+  "high": 799.0
  },
  "brands": [
-  {
-   "name": "中国黄金",
-   "region": "mainland",
-   "unit": "CNY/g",
-   "bar": 991,
-   "platinum": 535,
-   "gold": 1223
-  },
-  {
-   "name": "周生生",
-   "region": "mainland",
-   "unit": "CNY/g",
-   "bar": 1083,
-   "platinum": 589,
-   "gold": 1223
-  },
   {
    "name": "周大生",
    "region": "mainland",
    "unit": "CNY/g",
-   "platinum": 589,
-   "gold": 1221
+   "platinum": 516,
+   "gold": 1111
   },
   {
    "name": "周大福",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1077,
-   "gold": 1221
+   "bar": 980,
+   "gold": 1111
   },
   {
    "name": "潮宏基",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1077,
-   "platinum": 589,
-   "gold": 1221
+   "bar": 980,
+   "platinum": 516,
+   "gold": 1111
   },
   {
    "name": "谢瑞麟",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1083,
-   "gold": 1221
+   "bar": 980,
+   "gold": 1111
   },
   {
    "name": "金至尊",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1077,
-   "platinum": 589,
-   "gold": 1221
-  },
-  {
-   "name": "老凤祥",
-   "region": "mainland",
-   "unit": "CNY/g",
-   "bar": 1077,
-   "platinum": 600,
-   "gold": 1220
-  },
-  {
-   "name": "六福珠宝",
-   "region": "mainland",
-   "unit": "CNY/g",
-   "bar": 1077,
-   "platinum": 589,
-   "gold": 1219
+   "bar": 980,
+   "platinum": 516,
+   "gold": 1111
   },
   {
    "name": "老庙黄金",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1042,
-   "platinum": 589,
-   "gold": 1217
+   "bar": 935,
+   "platinum": 516,
+   "gold": 1110
+  },
+  {
+   "name": "六福珠宝",
+   "region": "mainland",
+   "unit": "CNY/g",
+   "bar": 980,
+   "platinum": 516,
+   "gold": 1109
+  },
+  {
+   "name": "老凤祥",
+   "region": "mainland",
+   "unit": "CNY/g",
+   "bar": 974,
+   "platinum": 550,
+   "gold": 1109
+  },
+  {
+   "name": "周生生",
+   "region": "mainland",
+   "unit": "CNY/g",
+   "bar": 980,
+   "platinum": 516,
+   "gold": 1108
+  },
+  {
+   "name": "中国黄金",
+   "region": "mainland",
+   "unit": "CNY/g",
+   "bar": 806,
+   "platinum": 520,
+   "gold": 1106
   },
   {
    "name": "周六福",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1077,
-   "platinum": 609,
-   "gold": 1216
+   "bar": 980,
+   "platinum": 536,
+   "gold": 1106
   },
   {
    "name": "菜百首饰",
    "region": "mainland",
    "unit": "CNY/g",
-   "bar": 1032,
-   "platinum": 535,
-   "gold": 1215
+   "bar": 985,
+   "platinum": 520,
+   "gold": 1098
   },
   {
    "name": "香港周大福",
    "region": "hk",
    "unit": "HKD/两",
-   "gold": 46900
+   "gold": 42333
   },
   {
    "name": "香港六福珠宝",
    "region": "hk",
    "unit": "HKD/两",
-   "bar": 41285,
-   "platinum": 18378,
-   "gold": 46824
+   "bar": 37242,
+   "platinum": 16245,
+   "gold": 42258
   },
   {
    "name": "香港周生生",
    "region": "hk",
    "unit": "HKD/两",
-   "bar": 41285,
-   "platinum": 18378,
-   "gold": 46824
+   "bar": 37242,
+   "platinum": 16245,
+   "gold": 42258
   },
   {
    "name": "香港老凤祥",
    "region": "hk",
    "unit": "HKD/两",
-   "bar": 41285,
-   "platinum": 18378,
-   "gold": 46824
+   "bar": 37242,
+   "platinum": 16245,
+   "gold": 42258
   },
   {
    "name": "香港谢瑞麟",
    "region": "hk",
    "unit": "HKD/两",
-   "bar": 41285,
-   "platinum": 18378,
-   "gold": 46824
+   "bar": 37242,
+   "platinum": 16245,
+   "gold": 42258
   },
   {
    "name": "香港金至尊",
    "region": "hk",
    "unit": "HKD/两",
-   "bar": 41285,
-   "platinum": 18378,
-   "gold": 46824
+   "bar": 37242,
+   "platinum": 16245,
+   "gold": 42258
   }
  ],
  "brand_stats": {
   "gold": {
    "min": {
     "name": "菜百首饰",
-    "price": 1215
+    "price": 1098
    },
    "max": {
-    "name": "中国黄金",
-    "price": 1223
+    "name": "周大生",
+    "price": 1111
    },
-   "avg": 1219.83,
-   "spread": 8,
+   "avg": 1108.42,
+   "spread": 13,
    "count": 12
   },
   "bar": {
    "min": {
     "name": "中国黄金",
-    "price": 991
+    "price": 806
    },
    "max": {
-    "name": "周生生",
-    "price": 1083
+    "name": "菜百首饰",
+    "price": 985
    },
-   "avg": 1063.0,
-   "spread": 92,
+   "avg": 960.0,
+   "spread": 179,
    "count": 11
   },
   "platinum": {
    "min": {
-    "name": "中国黄金",
-    "price": 535
+    "name": "周大生",
+    "price": 516
    },
    "max": {
-    "name": "周六福",
-    "price": 609
+    "name": "老凤祥",
+    "price": 550
    },
-   "avg": 581.3,
-   "spread": 74,
+   "avg": 522.2,
+   "spread": 34,
    "count": 10
   }
  },
  "bank_bars": {
-  "date": "2026-11-07",
+  "date": "2026-12-21",
   "unit": "CNY/g",
   "items": [
    {
     "name": "工商银行",
     "product": "如意金条价格",
-    "price": 890.08,
-    "quote_time": "12:11:53",
+    "price": 805.77,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "中国银行",
     "product": "投资金条价格",
-    "price": 883.7,
-    "quote_time": "12:11:53",
+    "price": 805.1,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "建设银行",
     "product": "投资金条价格",
-    "price": 891.1,
-    "quote_time": "12:11:53",
+    "price": 804.9,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "农业银行",
     "product": "投资金条价格",
-    "price": 891.3,
-    "quote_time": "12:11:53",
+    "price": 810.38,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "民生银行",
     "product": "投资金条价格",
-    "price": 887.75,
-    "quote_time": "12:11:53",
+    "price": 807.0,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "平安银行",
     "product": "投资金条价格",
-    "price": 896.2,
-    "quote_time": "12:11:53",
+    "price": 810.7,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "邮政银行",
     "product": "投资金条价格",
-    "price": 886.2,
-    "quote_time": "12:11:53",
+    "price": 807.0,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "招商银行",
     "product": "投资金条价格",
-    "price": 893.81,
-    "quote_time": "12:11:53",
+    "price": 803.51,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "交通银行",
     "product": "投资金条价格",
-    "price": 886.7,
-    "quote_time": "12:11:53",
+    "price": 808.0,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "中信银行",
     "product": "投资金条价格",
-    "price": 884.5,
-    "quote_time": "12:11:53",
+    "price": 804.1,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "兴业银行",
     "product": "投资金条价格",
-    "price": 883.11,
-    "quote_time": "12:11:53",
+    "price": 804.5,
+    "quote_time": "15:12:51",
     "is_bank": true
    },
    {
     "name": "中国黄金",
     "product": "投资金条价格",
-    "price": 890.0,
-    "quote_time": "12:11:53",
+    "price": 805.6,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "菜百首饰",
     "product": "投资金条价格",
-    "price": 896.0,
-    "quote_time": "12:11:53",
+    "price": 805.1,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "周大福",
     "product": "工艺金条价格",
-    "price": 1077.0,
-    "quote_time": "12:11:53",
+    "price": 980.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "周大福",
     "product": "投资金条价格",
-    "price": 947.0,
-    "quote_time": "12:11:53",
+    "price": 850.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "六福珠宝",
     "product": "工艺金条价格",
-    "price": 1075.0,
-    "quote_time": "12:11:53",
+    "price": 978.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "金至尊珠宝",
     "product": "工艺金条价格",
-    "price": 1075.0,
-    "quote_time": "12:11:53",
+    "price": 978.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "老凤祥",
     "product": "投资金条价格",
-    "price": 1077.0,
-    "quote_time": "12:11:53",
+    "price": 974.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "老庙黄金",
     "product": "投资金条价格",
-    "price": 1042.0,
-    "quote_time": "12:11:53",
+    "price": 935.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    },
    {
     "name": "周生生",
     "product": "工艺金条价格",
-    "price": 1076.0,
-    "quote_time": "12:11:53",
+    "price": 977.0,
+    "quote_time": "15:12:51",
     "is_bank": false
    }
   ],
   "stats": {
    "min": {
-    "name": "兴业银行",
-    "price": 883.11
+    "name": "招商银行",
+    "price": 803.51
    },
    "max": {
     "name": "平安银行",
-    "price": 896.2
+    "price": 810.7
    },
-   "avg": 888.59,
-   "spread": 13.09,
+   "avg": 806.45,
+   "spread": 7.19,
    "count": 11
   }
  },
  "premium": {
-  "benchmark_date": "2026-11-06",
-  "benchmark_close": 868.57,
-  "brand_gold_avg": 1219.83,
-  "brand_gold_min": 1215,
-  "brand_gold_max": 1223,
-  "amount": 351.26,
-  "pct": 0.4044
+  "benchmark_date": "2026-12-21",
+  "benchmark_close": 789.58,
+  "brand_gold_avg": 1108.42,
+  "brand_gold_min": 1098,
+  "brand_gold_max": 1111,
+  "amount": 318.84,
+  "pct": 0.4038
  }
 }
